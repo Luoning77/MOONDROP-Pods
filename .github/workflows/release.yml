@@ -33,6 +33,8 @@ jobs:
 
       - name: Build release APK
         run: ./gradlew :app:assembleRelease
+        env:
+          APP_VERSION: ${{ steps.version.outputs.version }}
 
       - name: Sign release APK
         id: sign

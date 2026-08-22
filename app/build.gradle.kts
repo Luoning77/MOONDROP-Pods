@@ -1,3 +1,5 @@
+import java.net.URL
+
 plugins {
     alias(libs.plugins.agp.app)
     alias(libs.plugins.lsplugin.apksign)
@@ -23,7 +25,8 @@ android {
         minSdk = 35
         targetSdk = 36
         versionCode = 15
-        versionName = "2.0.7"
+        // CI 环境用 git tag 版本号，本地构建用默认值
+        versionName = System.getenv("APP_VERSION") ?: "local-dev"
         buildConfigField("long", "BUILD_TIMESTAMP", System.currentTimeMillis().toString())
     }
 
