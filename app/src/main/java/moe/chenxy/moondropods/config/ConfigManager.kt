@@ -11,7 +11,7 @@ data class AppConfig(
     val fakeDeviceId: String = ConfigManager.DEFAULT_FAKE_DEVICE_ID,
     val logLevel: Int = ConfigManager.LOG_LEVEL_BASIC,
     val islandMode: Int = ConfigManager.ISLAND_MODE_MODULE,
-    val islandShowTimings: Set<Int> = setOf(ISLAND_SHOW_TIMING_CONNECTED),
+    val islandShowTimings: Set<Int> = setOf(ConfigManager.ISLAND_SHOW_TIMING_CONNECTED),
     val notificationClickAction: Int = ConfigManager.NOTIFICATION_CLICK_MODULE_POPUP,
     val moreClickAction: Int = ConfigManager.MORE_CLICK_MODULE,
     val adaptiveCapabilityOverride: Int = ConfigManager.CAPABILITY_OVERRIDE_AUTO,
