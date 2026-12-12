@@ -9,7 +9,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%2015%2B-green?style=flat-square&logo=android&logoColor=white)](https://www.android.com)
 [![Framework](https://img.shields.io/badge/Framework-LSPosed-blueviolet?style=flat-square&logo=android&logoColor=white)](https://github.com/LSPosed/LSPosed)
 [![ROM](https://img.shields.io/badge/ROM-HyperOS%20%2F%20澎湃OS-orange?style=flat-square&logo=xiaomi&logoColor=white)](https://hyperos.mi.com)
-[![Protocol](https://img.shields.io/badge/Protocol-GAIA%20V3-blue?style=flat-square)](https://github.com/roxyyn0304/moondrop-gaia-protocol)
+[![Protocol](https://img.shields.io/badge/Protocol-GAIA%20V3-blue?style=flat-square)](https://github.com/Luoning77/moondrop-gaia-protocol)
 [![License](https://img.shields.io/badge/License-GPL--3.0-red?style=flat-square)](LICENSE)
 
 **English** | **简体中文**
@@ -24,7 +24,7 @@
 把 MOONDROP Pudding（布丁）TWS 耳机深度接入小米 HyperOS：
 
 - 系统级 **ANC / 增益** 控制，支持超级岛、融合设备中心
-- 基于 [moondrop-gaia-protocol](https://github.com/roxyyn0304/moondrop-gaia-protocol)
+- 基于 [moondrop-gaia-protocol](https://github.com/Luoning77/moondrop-gaia-protocol)
   逆向协议库（btsnoop 抓包验证）直连耳机 SPP
 
 ---
@@ -78,7 +78,7 @@
 
 ### 安装步骤
 
-1. 安装 APK（[Releases](https://github.com/roxyyn0304/MOONDROP-Pods/releases) 页面下载）
+1. 安装 APK（[Releases](https://github.com/Luoning77/MOONDROP-Pods/releases) 页面下载）
 2. 在 **LSPosed** 中启用模块，勾选推荐作用域：
    - `com.android.bluetooth`
    - `com.milink.service`
@@ -113,7 +113,7 @@
 
 - [OppoPods](https://github.com/1812z/OppoPods) by 1812z — 原始项目
 - [Miuix](https://github.com/YuKongA/miuix) — HyperOS 风格 Compose UI 组件
-- [moondrop-gaia-protocol](https://github.com/roxyyn0304/moondrop-gaia-protocol) — MOONDROP 协议库
+- [moondrop-gaia-protocol](https://github.com/Luoning77/moondrop-gaia-protocol) — MOONDROP 协议库
 
 ## 📄 许可证
 
