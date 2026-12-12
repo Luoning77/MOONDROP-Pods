@@ -50,10 +50,10 @@ fun AboutPage(
                 Card {
                     BasicComponent(
                         title = "MOONDROP-Pods",
-                        summary = "https://github.com/roxyyn0304/MOONDROP-Pods",
+                        summary = "https://github.com/Luoning77/MOONDROP-Pods",
                         onClick = {
                             Intent(Intent.ACTION_VIEW).apply {
-                                this.data = Uri.parse("https://github.com/roxyyn0304/MOONDROP-Pods")
+                                this.data = Uri.parse("https://github.com/Luoning77/MOONDROP-Pods")
                                 context.startActivity(this)
                             }
                         }

@@ -9,7 +9,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%2015%2B-green?style=flat-square&logo=android&logoColor=white)](https://www.android.com)
 [![Framework](https://img.shields.io/badge/Framework-LSPosed-blueviolet?style=flat-square&logo=android&logoColor=white)](https://github.com/LSPosed/LSPosed)
 [![ROM](https://img.shields.io/badge/ROM-HyperOS-orange?style=flat-square&logo=xiaomi&logoColor=white)](https://hyperos.mi.com)
-[![Protocol](https://img.shields.io/badge/Protocol-GAIA%20V3-blue?style=flat-square)](https://github.com/roxyyn0304/moondrop-gaia-protocol)
+[![Protocol](https://img.shields.io/badge/Protocol-GAIA%20V3-blue?style=flat-square)](https://github.com/Luoning77/moondrop-gaia-protocol)
 [![License](https://img.shields.io/badge/License-GPL--3.0-red?style=flat-square)](LICENSE)
 
 **English** | **[简体中文](README.md)**
@@ -25,7 +25,7 @@ An Xposed module for **MOONDROP earphones** on Xiaomi HyperOS, based on [OppoPod
 It deeply integrates the MOONDROP Pudding TWS earphones into HyperOS:
 
 - System-level **ANC / Gain** control with Hyper Island and Fusion Device Center support
-- Direct SPP communication based on the [moondrop-gaia-protocol](https://github.com/roxyyn0304/moondrop-gaia-protocol)
+- Direct SPP communication based on the [moondrop-gaia-protocol](https://github.com/Luoning77/moondrop-gaia-protocol)
   reverse-engineered library (verified via btsnoop captures)
 
 ---
@@ -79,7 +79,7 @@ It deeply integrates the MOONDROP Pudding TWS earphones into HyperOS:
 
 ### Installation
 
-1. Install the APK (download from [Releases](https://github.com/roxyyn0304/MOONDROP-Pods/releases))
+1. Install the APK (download from [Releases](https://github.com/Luoning77/MOONDROP-Pods/releases))
 2. Enable the module in **LSPosed** and select the recommended scopes:
    - `com.android.bluetooth`
    - `com.milink.service`
@@ -115,7 +115,7 @@ It deeply integrates the MOONDROP Pudding TWS earphones into HyperOS:
 
 - [OppoPods](https://github.com/1812z/OppoPods) by 1812z — original project
 - [Miuix](https://github.com/YuKongA/miuix) — HyperOS-style Compose UI components
-- [moondrop-gaia-protocol](https://github.com/roxyyn0304/moondrop-gaia-protocol) — MOONDROP protocol library
+- [moondrop-gaia-protocol](https://github.com/Luoning77/moondrop-gaia-protocol) — MOONDROP protocol library
 
 ## 📄 License
 
